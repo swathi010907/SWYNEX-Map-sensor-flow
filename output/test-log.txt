@@ -1,0 +1,3 @@
+T01 Normal input | stored=160; rejected=0 [] | PASS
+T02 Missing or empty input | stored=0; rejected=1 ['missing: watts'] | PASS
+T03 Constraint violation | stored=0; rejected=1 ['watts outside 0-500'] | PASS

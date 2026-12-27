@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,stored=160; rejected=0 [],stored=160; rejected=0 [],PASS,output/T01/ and output/test-log.txt
+T02,Missing or empty input,stored=0; rejected=1 ['missing: watts'],stored=0; rejected=1 ['missing: watts'],PASS,output/T02/ and output/test-log.txt
+T03,Constraint violation,stored=0; rejected=1 ['watts outside 0-500'],stored=0; rejected=1 ['watts outside 0-500'],PASS,output/T03/ and output/test-log.txt
